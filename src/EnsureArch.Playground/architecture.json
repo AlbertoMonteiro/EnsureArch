@@ -1,0 +1,23 @@
+{
+  "baseNamespace": "EnsureArch.Playground",
+  "rules": [
+    {
+      "on": "Api", "allow": ["IoC","ServiceDefaults","Shareable"]
+    },
+    {
+      "on": "Domain", "allow": ["Shareable"]
+    },
+    {
+      "on": "Data", "allow": ["Domain","Shareable"]
+    },
+    {
+      "on": "IoC", "allow": ["Api","Domain","Data","ServiceDefaults","Shareable"]
+    },
+    {
+      "on": "ServiceDefaults", "allow": ["Shareable"]
+    },
+    {
+      "on": "Shareable", "allow": []
+    }
+  ]
+}

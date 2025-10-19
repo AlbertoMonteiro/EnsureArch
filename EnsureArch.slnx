@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/EnsureArch.Analyzer/EnsureArch.Analyzer.csproj" />
+  <Project Path="src/EnsureArch.Playground/EnsureArch.Playground.csproj" />
+</Solution>

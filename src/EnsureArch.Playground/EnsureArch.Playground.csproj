@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EnsureArch.Analyzer\EnsureArch.Analyzer.csproj" OutputItemType="Analyzer" />
+
+  </ItemGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="architecture.json" />
+  </ItemGroup>
+
+</Project>
